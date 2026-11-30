@@ -434,7 +434,7 @@ KAMIS_CERT_KEY=your_kamis_api_key
 NEXT_PUBLIC_SITE_URL=your_site_url
 TOSS_SECRET_KEY=your_toss_secret_key
 NEXT_PUBLIC_TOSS_CLIENT_KEY=your_toss_client_key
-OPENAI_API_KEY=your_openai_api_key
+GEMINI_API_KEY=your_gemini_api_key
 ```
 ---
 
